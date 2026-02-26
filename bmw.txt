@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMW Complete Models</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+header {
+    background: black;
+    padding: 40px;
+    text-align: center;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+nav {
+    background: #1c1c1c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    border-bottom: 2px solid #444;
+    padding-bottom: 10px;
+}
+
+footer {
+    background: #1c1c1c;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+BMW Complete Lineup 🚗🔥
+</header>
+
+<nav>
+<a href="#modern">Modern BMW</a>
+<a href="#mseries">M Series</a>
+<a href="#classic">Classic BMW</a>
+</nav>
+
+<section id="modern">
+<h2>Modern BMW Models</h2>
+
+<div class="card">
+<h3>BMW 320i (G20)</h3>
+<p>2.0L Turbo – 184 HP</p>
+<p>0-100 km/h: ~7.1 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW 530i (G30)</h3>
+<p>2.0L Turbo – 252 HP</p>
+<p>0-100 km/h: ~6 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW 740i (G70)</h3>
+<p>3.0L Turbo – 375 HP</p>
+<p>0-100 km/h: ~5.2 sec</p>
+</div>
+
+</section>
+
+<section id="mseries">
+<h2>BMW M Performance 🔥</h2>
+
+<div class="card">
+<h3>BMW M2 (G87)</h3>
+<p>3.0L Twin Turbo – 460 HP</p>
+<p>0-100 km/h: ~4.1 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW M4 (G82)</h3>
+<p>3.0L Twin Turbo – 480–510 HP</p>
+<p>0-100 km/h: ~3.8 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW M6 (F13)</h3>
+<p>4.4L V8 Twin Turbo – 560 HP</p>
+<p>0-100 km/h: ~4.2 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW M5 CS</h3>
+<p>4.4L V8 – 627 HP</p>
+<p>0-100 km/h: ~3.0 sec</p>
+</div>
+
+</section>
+
+<section id="classic">
+<h2>Classic BMW Models 👑</h2>
+
+<div class="card">
+<h3>BMW E46 M3 (2000–2006)</h3>
+<p>3.2L Inline-6 – 343 HP</p>
+<p>0-100 km/h: ~5.1 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW E60 M5 (2005–2010)</h3>
+<p>5.0L V10 – 507 HP</p>
+<p>0-100 km/h: ~4.7 sec</p>
+</div>
+
+<div class="card">
+<h3>BMW E39 M5 (1998–2003)</h3>
+<p>4.9L V8 – 400 HP</p>
+<p>0-100 km/h: ~5.3 sec</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 BMW Info | Built by Dima
+</footer>
+
+</body>
+</html>
